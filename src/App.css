@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa 0%, #d4f0b3 100%);
+  color: #212529;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background-color: #0a1163;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-content {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffe135;
+}
+
+.logo-placeholder {
+  background: white;
+  color: #0a1163;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #ffe135;
+}
+
+.user-area {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 14px;
+}
+
+/* CONTEÚDO */
+
+.main-content {
+  flex: 1;
+  padding: 35px 0;
+}
+
+.welcome h1 {
+  color: #0a1163;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #555;
+}
+
+/* GRID */
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.avisos-card,
+.turmas-card {
+  background: white;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.section-title h2 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+/* AVISOS */
+
+.aviso {
+  padding: 18px;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+.aviso h3 {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+.aviso p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aviso small {
+  color: #666;
+}
+
+.aviso.urgente {
+  background-color: #ffe5e5;
+  border-left: 5px solid #dc3545;
+}
+
+.aviso.geral {
+  background-color: #e5f5e8;
+  border-left: 5px solid #198754;
+}
+
+/* TURMAS */
+
+details {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background: white;
+}
+
+summary {
+  padding: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0a1163;
+}
+
+details ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+details li {
+  padding: 9px 12px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* RODAPÉ */
+
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+  .navbar-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 0;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .user-area {
+    margin-bottom: 5px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome h1 {
+    font-size: 22px;
+  }
+
+}
