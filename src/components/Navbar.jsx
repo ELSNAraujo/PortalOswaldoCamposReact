@@ -1,55 +1,35 @@
 import { Link } from 'react-router-dom'
 
-function Navbar() {
-
+function Navbar({ estaLogado }) {
   return (
-
     <header className="navbar">
-
       <div className="container navbar-content">
-
         <Link to="/" className="brand">
-
-          <div className="logo-placeholder">
-            🏫
-          </div>
-
-          <span>Mural Digital</span>
-
-        </Link>
-
+  <div className="logo-placeholder">
+    <img src="/logo-escola.jpg" alt="Logo da Escola Municipal Oswaldo Campos" />
+  </div>
+  <span>Mural Digital</span>
+</Link>
 
         <nav>
+          <Link to="/">Página Inicial</Link>
+          <a href="/#turmas">Turmas</a>
 
-          <Link to="/">
-            Página Inicial
-          </Link>
-
-          <Link to="/novo-aviso">
-            Novo Aviso
-          </Link>
-
-          <a href="/#turmas">
-            Minhas Turmas
-          </a>
-
+          {estaLogado ? (
+            <>
+              <Link to="/admin">Painel Admin</Link>
+              <Link to="/novo-aviso">Novo Aviso</Link>
+            </>
+          ) : (
+            <Link to="/login">Área Administrativa</Link>
+          )}
         </nav>
 
-
         <div className="user-area">
-
-          <span>🔔</span>
-
-          <span>
-            👤 Prof. Elielson
-          </span>
-
+          <span>{estaLogado ? '👤 Gestão Logada' : '📢 Acesso Público'}</span>
         </div>
-
       </div>
-
     </header>
-
   )
 }
 
