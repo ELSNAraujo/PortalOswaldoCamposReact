@@ -412,7 +412,23 @@ footer {
 footer p {
   margin: 0;
 }
+/* Corrige contraste de títulos e filtros  */
+h2,
+.section-title h2 {
+  color: #0a1163;
+}
 
+.filtros-mural select,
+.form-group input,
+.form-group select,
+.form-group textarea {
+  color: #1e293b;
+}
+
+/* Impede que o cartão de Turmas estique com espaço vazio embaixo */
+.content-grid {
+  align-items: start;
+}
 /* RESPONSIVIDADE */
 
 @media (max-width: 768px) {
